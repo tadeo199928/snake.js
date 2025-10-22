@@ -1,31 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Snake</title>
     <script src="game.js" type="text/javascript" defer></script>
-    <link rel="stylesheet" href="gameStyle.css">
+    <link rel="stylesheet" href="gameStyle.css" />
+  </head>
 
-</head>
-
-
-<body class="gamebody">
+  <body class="gamebody">
     <div id="notification" class="notification-popup"></div>
     <div>
-        <p id="info">Use the Arrows to move!</p>
+      <p id="info">Use the Arrows to move!</p>
     </div>
-    <div id= "box">
-    <div id="board"></div>
-    <div class="boardInfo">
+    <div id="box">
+      <div id="board"></div>
+      <div class="boardInfo">
         <div>
-            Score: <div id="scoreBoard"></div>
+          Score:
+          <div id="scoreBoard"></div>
         </div>
 
-       
         <button id="start">Start</button>
+      </div>
+      <div id="gameOver">Game Over</div>
     </div>
-    <div id="gameOver">Game Over</div>
-</div>
-</body>
+    <button class="backbutton">
+      <a href="https://jose-vasconcelos.vercel.app/">Back to Home</a>
+    </button>
+  </body>
 </html>

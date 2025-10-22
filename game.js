@@ -162,3 +162,7 @@ const startGame = () => {
 };
 
 startButton.addEventListener("click", startGame);
+
+document.getElementById("home-button").addEventListener("click", function () {
+  window.open("https://jose-vasconcelos.vercel.app/", "_blank");
+});
